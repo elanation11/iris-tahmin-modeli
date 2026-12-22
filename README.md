@@ -1,1 +1,0 @@
-# iris-tahmin-modeli
