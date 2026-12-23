@@ -1,7 +1,7 @@
 # İris Çiçeği Tür Tahmini
 **Problem:** Yaprak ölçülerinden iris çiçeğinin türünü tahmin etmek.
 
-**Canlı uygulama:** (yayınlayınca eklenecek)
+Canlı uygulama: https://iristahmin.streamlit.app
 
 ## Veri
 Iris veri seti (150 örnek, 3 tür, CC BY 4.0), scikit-learn içinde hazır gelir.
