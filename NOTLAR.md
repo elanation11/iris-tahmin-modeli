@@ -6,4 +6,4 @@
 - Sınıflar dengeli kalsın diye veriyi stratify ile böldüm.
 
 ## Karşılaştığım hatalar ve çözümleri
-(Kurulum ve yayınlamada yaşadıklarını buraya yaz.)
+- .gitignore dosyası yüklenemedi; GitHub'da "Create new file" ile oluşturarak çözdüm.
